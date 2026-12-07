@@ -1,6 +1,6 @@
 # Descending Kunlun
 A simple vertical scrolling key-collecting game.
-![Alt text](images/showcase.webp)
+![Alt text](1eb206ec-d323-4217-b06e-6d6c86f10e96.webp)
 ---
 Scattered around the mountains from top to bottom lies multiple hidden keys scattered by a mischiveous monkey. Collect these keys and reach the opened gates to beat the game
 -
