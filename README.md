@@ -17,8 +17,35 @@ Features:
 Libraries used:
 Nlohmann json to parse map data
 Raylib library 
+# macos installation:
+Download descendkunlunmacos.zip from the latest release.
 
-Compilation:
+Open your Downloads folder and double-click the ZIP file to extract it.
+
+Keep the game executable and its assets folder together in the same folder. Do not move the executable by itself.
+
+If macOS prevents the game from opening because it cannot verify the developer, follow the instructions below.
+# Opening the game on macos
+
+# Monterey
+Double-click the game executable.
+When macOS displays a security warning, click Done or dismiss the warning.
+Open the Apple menu and select System Preferences.
+Open Security & Privacy.
+Select the General tab.
+Find the message indicating that the game was blocked from opening.
+Select Open Anyway and confirm your choice.
+Try opening the game again. If another confirmation appears, select Open.
+
+# Newer versions
+Try opening the game once and dismiss the security warning.
+Open the Apple menu and select System Settings.
+Navigate to Privacy & Security.
+Scroll down to the Security section.
+Find the message about the blocked game and select Open Anyway.
+Confirm your choice and launch the game again.
+
+# Compilation:
 
 Have some sort of C++ compiler, and make sure youre using C++ 17+. (im using c++20) (this is on macos btw)
 Cd to the directory of the games folder
